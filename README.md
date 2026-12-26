@@ -31,8 +31,7 @@ unzip it and run `sh start.sh`. The guide is [INSTALL.md](INSTALL.md).
 - An AI model you choose: Claude, OpenAI, or one on your own network so nothing leaves the building. Microsoft Dynamics
   AX 2012, Epicor Kinetic and Infor CloudSuite Industrial (SyteLine) are already known to VERUS, so it reads them faster.
 
-**Windows may warn** that it does not recognise the installer ("Windows protected your PC"): choose More info, then
-Run anyway. The installer is not yet code-signed.
+**If Windows says it protected your PC,** choose More info, then Run anyway.
 
 ## What you get, free for 30 days
 
